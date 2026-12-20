@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金马仑高山草莓园 · 果园汇</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0f7f0', 100: '#dcefda', 200: '#bce0b8', 300: '#8fc988',
+              400: '#5eab55', 500: '#3d8b35', 600: '#2d6f27', 700: '#255922',
+              800: '#20471e', 900: '#1b3b1a',
+            },
+            accent: { 400: '#f5a623', 500: '#e09000' }
+          },
+          fontFamily: { sans: ['"Noto Sans SC"', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>body { font-family: "Noto Sans SC", system-ui, sans-serif; }</style>
+</head>
+<body class="bg-primary-50 text-gray-800 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-primary-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="text-2xl">🌳</span>
+        <span class="text-xl font-bold text-primary-700">果园汇</span>
+      </a>
+      <a href="index.html" class="text-sm text-primary-600 hover:text-primary-800">← 返回果园列表</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+    <div class="grid lg:grid-cols-2 gap-10">
+      <!-- Gallery -->
+      <div>
+        <div class="rounded-2xl overflow-hidden shadow-lg mb-4">
+          <img id="mainImg" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1000&q=80"
+               alt="金马仑草莓园" class="w-full h-80 object-cover" />
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=400&q=80"
+               class="rounded-xl h-24 object-cover cursor-pointer ring-2 ring-primary-400" onclick="document.getElementById('mainImg').src=this.src" alt="草莓1" />
+          <img src="https://images.unsplash.com/photo-1518635017495-4c00f7490ef5?auto=format&fit=crop&w=400&q=80"
+               class="rounded-xl h-24 object-cover cursor-pointer hover:opacity-90" onclick="document.getElementById('mainImg').src=this.src" alt="草莓2" />
+          <img src="https://images.unsplash.com/photo-1587393855524-087f83d95bc9?auto=format&fit=crop&w=400&q=80"
+               class="rounded-xl h-24 object-cover cursor-pointer hover:opacity-90" onclick="document.getElementById('mainImg').src=this.src" alt="草莓3" />
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">彭亨 · 金马仑高原</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold text-primary-800 mb-3">金马仑高山草莓园</h1>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          位于金马仑高原，海拔约 1500 米，日夜温差大，草莓生长缓慢而甜度高。果园采用无土栽培与部分有机管理，现摘现发，减少运输损耗。适合鲜食、制作果酱、蛋糕装饰，也是家庭亲子体验的好选择。
+        </p>
+
+        <div class="bg-white rounded-2xl border border-primary-100 p-5 mb-6 shadow-sm">
+          <h3 class="font-semibold text-primary-800 mb-3">主打产品</h3>
+          <ul class="space-y-2 text-sm">
+            <li class="flex justify-between"><span>新鲜草莓（中盒约 250g）</span><span class="font-medium text-primary-600">RM18 – 25</span></li>
+            <li class="flex justify-between"><span>新鲜草莓（大盒约 500g）</span><span class="font-medium text-primary-600">RM32 – 42</span></li>
+            <li class="flex justify-between"><span>草莓苗（可带走种植）</span><span class="font-medium text-primary-600">RM15 / 株</span></li>
+            <li class="flex justify-between"><span>自制草莓酱（小瓶）</span><span class="font-medium text-primary-600">RM20</span></li>
+          </ul>
+          <p class="text-xs text-gray-500 mt-3">* 价格随季节与产量浮动，以 WhatsApp 确认为准</p>
+        </div>
+
+        <div class="bg-primary-50 rounded-2xl border border-primary-200 p-5">
+          <h3 class="font-semibold text-primary-800 mb-2">预订须知</h3>
+          <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+            <li>先支付 <strong>RM5 订位费</strong>，通过 WhatsApp 确认后生效</li>
+            <li>订位费可抵扣最终货款，或作为服务费保留</li>
+            <li>高峰期建议提前 2–3 天预订</li>
+            <li>可安排金马仑自取或指定地点配送（另计）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order form -->
+    <section class="mt-14 max-w-xl mx-auto">
+      <div class="bg-white rounded-2xl shadow-lg border border-primary-100 p-6 sm:p-8">
+        <h2 class="text-xl font-bold text-primary-800 mb-1">预订此果园</h2>
+        <p class="text-sm text-gray-500 mb-6">填写信息后点击按钮，将跳转 WhatsApp 并自动带上您的需求，支付 RM5 订位即可。</p>
+
+        <form id="orderForm" class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">您的姓名 *</label>
+            <input type="text" id="name" required placeholder="例如：张三"
+                   class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 focus:border-primary-400 outline-none transition" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">联系电话 *</label>
+            <input type="tel" id="phone" required placeholder="例如：012-3456789"
+                   class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 focus:border-primary-400 outline-none transition" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">想预订的产品</label>
+            <select id="product" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 focus:border-primary-400 outline-none transition">
+              <option value="新鲜草莓（中盒）">新鲜草莓（中盒）</option>
+              <option value="新鲜草莓（大盒）">新鲜草莓（大盒）</option>
+              <option value="草莓苗">草莓苗</option>
+              <option value="自制草莓酱">自制草莓酱</option>
+              <option value="其他 / 咨询">其他 / 咨询</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">数量 / 备注</label>
+            <textarea id="note" rows="2" placeholder="例如：2 大盒，希望周末取货"
+                      class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 focus:border-primary-400 outline-none transition resize-none"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3.5 rounded-xl shadow transition flex items-center justify-center gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            支付 RM5 订位 · 打开 WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary-900 text-primary-100 mt-16">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm">
+      <p>WhatsApp：<a href="https://wa.me/60167229681" class="underline">016-722 9681</a> · © 2026 果园汇</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const product = document.getElementById('product').value;
+      const note = document.getElementById('note').value.trim();
+      const text = `你好，我想预订【金马仑高山草莓园】\n产品：${product}\n数量/备注：${note || '无'}\n姓名：${name}\n电话：${phone}\n\n请协助安排 RM5 订位，谢谢！`;
+      const url = 'https://wa.me/60167229681?text=' + encodeURIComponent(text);
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>果园汇 · 连接您与优质果园</title>
+  <meta name="description" content="果园汇是马来西亚专业的果园与顾客撮合平台，让您轻松预订新鲜水果，支持 WhatsApp 订位。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0f7f0',
+              100: '#dcefda',
+              200: '#bce0b8',
+              300: '#8fc988',
+              400: '#5eab55',
+              500: '#3d8b35',
+              600: '#2d6f27',
+              700: '#255922',
+              800: '#20471e',
+              900: '#1b3b1a',
+            },
+            accent: {
+              400: '#f5a623',
+              500: '#e09000',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans SC"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: "Noto Sans SC", system-ui, sans-serif; }
+    .hero-bg {
+      background-image: linear-gradient(rgba(29, 59, 26, 0.55), rgba(29, 59, 26, 0.7)),
+        url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .card-hover { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -12px rgba(45, 111, 39, 0.25); }
+  </style>
+</head>
+<body class="bg-primary-50 text-gray-800 antialiased">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-primary-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="text-2xl">🌳</span>
+        <span class="text-xl font-bold text-primary-700 tracking-tight">果园汇</span>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-gray-600">
+        <a href="#orchards" class="hover:text-primary-600 transition">果园列表</a>
+        <a href="#about" class="hover:text-primary-600 transition">关于我们</a>
+        <a href="#how" class="hover:text-primary-600 transition">如何下单</a>
+        <a href="https://wa.me/60167229681" target="_blank" rel="noopener"
+           class="bg-primary-600 text-white px-4 py-2 rounded-full hover:bg-primary-700 transition shadow-sm">
+          WhatsApp 联系
+        </a>
+      </nav>
+      <a href="https://wa.me/60167229681" target="_blank" rel="noopener"
+         class="sm:hidden bg-primary-600 text-white px-3 py-1.5 rounded-full text-sm">
+        联系
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-bg text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28 text-center">
+      <h1 class="text-3xl sm:text-5xl font-bold leading-tight mb-4 drop-shadow-md">
+        连接您与优质果园
+      </h1>
+      <p class="text-lg sm:text-xl text-primary-100 max-w-2xl mx-auto mb-8 leading-relaxed">
+        我们撮合顾客与本地果园，让新鲜水果直达您手中。<br class="hidden sm:block" />
+        先付 RM5 订位，专人通过 WhatsApp 为您安排。
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="#orchards"
+           class="inline-flex items-center justify-center bg-white text-primary-700 font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-primary-50 transition">
+          浏览果园
+        </a>
+        <a href="https://wa.me/60167229681?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%9E%9C%E5%9B%AD%E6%B1%87%E7%9A%84%E9%A2%84%E8%AE%A2%E6%9C%8D%E5%8A%A1"
+           target="_blank" rel="noopener"
+           class="inline-flex items-center justify-center bg-accent-400 text-white font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-accent-500 transition">
+          立即 WhatsApp 咨询
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <div class="bg-white border-b border-primary-100">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-center gap-6 sm:gap-12 text-sm text-gray-600">
+      <div class="flex items-center gap-2">
+        <span class="text-primary-500 text-lg">✓</span>
+        <span>本地精选果园</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-primary-500 text-lg">✓</span>
+        <span>RM5 低成本订位</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-primary-500 text-lg">✓</span>
+        <span>WhatsApp 一对一服务</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-primary-500 text-lg">✓</span>
+        <span>新鲜直达</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Orchards -->
+  <section id="orchards" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="text-center mb-12">
+      <h2 class="text-2xl sm:text-3xl font-bold text-primary-800 mb-3">精选果园</h2>
+      <p class="text-gray-600 max-w-xl mx-auto">点击卡片查看详情与下单。每家果园都经过我们实地了解，品质有保障。</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <a href="orchard-strawberry.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-primary-100 block">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=800&q=80"
+               alt="金马仑草莓园" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg text-primary-800">金马仑高山草莓园</h3>
+            <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">彭亨</span>
+          </div>
+          <p class="text-gray-600 text-sm mb-3 line-clamp-2">凉爽高山气候孕育的甜美草莓，现摘现发，适合鲜食与DIY果酱。</p>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-primary-600 font-medium">从 RM18 / 盒起</span>
+            <span class="text-primary-500">查看详情 →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="orchard-durian.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-primary-100 block">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1596097635121-14b63b7a0c51?auto=format&fit=crop&w=800&q=80"
+               alt="彭亨榴莲园" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg text-primary-800">彭亨猫山王榴莲园</h3>
+            <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">彭亨</span>
+          </div>
+          <p class="text-gray-600 text-sm mb-3 line-clamp-2">正宗猫山王与黑刺，果园直送，果肉厚实香甜，适合团购与送礼。</p>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-primary-600 font-medium">从 RM35 / kg 起</span>
+            <span class="text-primary-500">查看详情 →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="orchard-mango.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-primary-100 block">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=800&q=80"
+               alt="霹雳芒果园" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg text-primary-800">霹雳甜蜜芒果园</h3>
+            <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">霹雳</span>
+          </div>
+          <p class="text-gray-600 text-sm mb-3 line-clamp-2">本地改良品种与泰国品种混种，果肉细腻多汁，季节限定。</p>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-primary-600 font-medium">从 RM12 / kg 起</span>
+            <span class="text-primary-500">查看详情 →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 4 -->
+      <a href="orchard-grape.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-primary-100 block">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=800&q=80"
+               alt="金马仑葡萄园" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg text-primary-800">金马仑高山葡萄园</h3>
+            <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">彭亨</span>
+          </div>
+          <p class="text-gray-600 text-sm mb-3 line-clamp-2">高山气候种植的无皮葡萄与无提，酸甜适中，适合鲜食与配酒。</p>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-primary-600 font-medium">从 RM25 / 串起</span>
+            <span class="text-primary-500">查看详情 →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 5 -->
+      <a href="orchard-orange.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-primary-100 block">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=800&q=80"
+               alt="柔佛柑橘园" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg text-primary-800">柔佛阳光柑橘园</h3>
+            <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">柔佛</span>
+          </div>
+          <p class="text-gray-600 text-sm mb-3 line-clamp-2">多汁甜橙与青柠，果园直采，适合榨汁与日常食用。</p>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-primary-600 font-medium">从 RM8 / kg 起</span>
+            <span class="text-primary-500">查看详情 →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 6 -->
+      <a href="orchard-jackfruit.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-primary-100 block">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=800&q=80"
+               alt="雪兰莪菠萝蜜园" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg text-primary-800">雪兰莪菠萝蜜园</h3>
+            <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">雪兰莪</span>
+          </div>
+          <p class="text-gray-600 text-sm mb-3 line-clamp-2">成熟甜菠萝蜜与嫩果，可鲜食也可做菜，果园现切包装。</p>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-primary-600 font-medium">从 RM6 / kg 起</span>
+            <span class="text-primary-500">查看详情 →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="bg-white border-y border-primary-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl sm:text-3xl font-bold text-primary-800 mb-3">如何下单</h2>
+        <p class="text-gray-600">简单三步，轻松拿到新鲜水果</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center text-2xl font-bold text-primary-700">1</div>
+          <h3 class="font-semibold text-lg mb-2">选择果园</h3>
+          <p class="text-gray-600 text-sm">浏览精选果园，查看产品与价格，点击进入详情页。</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center text-2xl font-bold text-primary-700">2</div>
+          <h3 class="font-semibold text-lg mb-2">支付 RM5 订位</h3>
+          <p class="text-gray-600 text-sm">通过 WhatsApp 联系我们（016-722 9681），支付 RM5 订位费，锁定名额。</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center text-2xl font-bold text-primary-700">3</div>
+          <h3 class="font-semibold text-lg mb-2">确认与配送</h3>
+          <p class="text-gray-600 text-sm">我们与果园确认订单，安排取货或配送，剩余款项到付或按约定支付。</p>
+        </div>
+      </div>
+      <div class="mt-10 text-center">
+        <p class="text-sm text-gray-500 mb-4">我们收取少量回扣作为服务费，让果园与顾客都能获得更好体验。</p>
+        <a href="https://wa.me/60167229681" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 bg-primary-600 text-white font-semibold px-6 py-3 rounded-full hover:bg-primary-700 transition shadow">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          016-722 9681
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-primary-800 mb-4">关于果园汇</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          果园汇是一个专注于<strong>撮合顾客与果园</strong>的平台。我们深入了解马来西亚各地优质果园，帮您省去自己联系、比价的麻烦。
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          您通过我们渠道下单，我们向果园收取少量回扣作为服务费。初期为了更好服务，我们先收取 <strong class="text-primary-700">RM5 订位费</strong>，通过 WhatsApp 确认后即可锁定订单。
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          无论是家庭自用、公司团购，还是节日送礼，我们都希望让新鲜水果变得更简单、更可靠。
+        </p>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef292d?auto=format&fit=crop&w=900&q=80"
+             alt="果园风景" class="w-full h-72 object-cover" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary-900 text-primary-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">🌳</span>
+          <span class="text-lg font-bold">果园汇</span>
+        </div>
+        <div class="text-sm text-center sm:text-right">
+          <p>WhatsApp：<a href="https://wa.me/60167229681" class="underline hover:text-white">016-722 9681</a></p>
+          <p class="mt-1 text-primary-300">© 2026 果园汇 · 连接您与优质果园</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

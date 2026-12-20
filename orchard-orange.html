@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>柔佛阳光柑橘园 · 果园汇</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { 50:'#f0f7f0',100:'#dcefda',200:'#bce0b8',300:'#8fc988',400:'#5eab55',500:'#3d8b35',600:'#2d6f27',700:'#255922',800:'#20471e',900:'#1b3b1a' },
+            accent: { 400:'#f5a623',500:'#e09000' }
+          },
+          fontFamily: { sans: ['"Noto Sans SC"', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>body { font-family: "Noto Sans SC", system-ui, sans-serif; }</style>
+</head>
+<body class="bg-primary-50 text-gray-800 antialiased">
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-primary-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2"><span class="text-2xl">🌳</span><span class="text-xl font-bold text-primary-700">果园汇</span></a>
+      <a href="index.html" class="text-sm text-primary-600 hover:text-primary-800">← 返回果园列表</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+    <div class="grid lg:grid-cols-2 gap-10">
+      <div>
+        <div class="rounded-2xl overflow-hidden shadow-lg mb-4">
+          <img id="mainImg" src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=1000&q=80" alt="柑橘" class="w-full h-80 object-cover" />
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=400&q=80" class="rounded-xl h-24 object-cover cursor-pointer ring-2 ring-primary-400" onclick="document.getElementById('mainImg').src=this.src" alt="1" />
+          <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab12?auto=format&fit=crop&w=400&q=80" class="rounded-xl h-24 object-cover cursor-pointer hover:opacity-90" onclick="document.getElementById('mainImg').src=this.src" alt="2" />
+          <img src="https://images.unsplash.com/photo-1582979515410-6a1a425a2700?auto=format&fit=crop&w=400&q=80" class="rounded-xl h-24 object-cover cursor-pointer hover:opacity-90" onclick="document.getElementById('mainImg').src=this.src" alt="3" />
+        </div>
+      </div>
+      <div>
+        <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full">柔佛</span>
+        <h1 class="text-2xl sm:text-3xl font-bold text-primary-800 mt-2 mb-3">柔佛阳光柑橘园</h1>
+        <p class="text-gray-600 leading-relaxed mb-6">阳光充足的柔佛地区种植的多汁甜橙与青柠，适合榨汁、鲜食与日常烹饪。果园直采，新鲜度高，适合家庭大批量采购与小商户。</p>
+        <div class="bg-white rounded-2xl border border-primary-100 p-5 mb-6 shadow-sm">
+          <h3 class="font-semibold text-primary-800 mb-3">主打产品</h3>
+          <ul class="space-y-2 text-sm">
+            <li class="flex justify-between"><span>甜橙（按 kg）</span><span class="font-medium text-primary-600">RM8 – 12 / kg</span></li>
+            <li class="flex justify-between"><span>青柠（按 kg）</span><span class="font-medium text-primary-600">RM10 – 15 / kg</span></li>
+            <li class="flex justify-between"><span>混合柑橘礼盒</span><span class="font-medium text-primary-600">RM35 起</span></li>
+          </ul>
+        </div>
+        <div class="bg-primary-50 rounded-2xl border border-primary-200 p-5">
+          <h3 class="font-semibold text-primary-800 mb-2">预订须知</h3>
+          <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+            <li>先支付 <strong>RM5 订位费</strong>，WhatsApp 确认后生效</li>
+            <li>大批量可谈优惠价</li>
+            <li>支持自取或配送到柔佛 / 新山一带</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-14 max-w-xl mx-auto">
+      <div class="bg-white rounded-2xl shadow-lg border border-primary-100 p-6 sm:p-8">
+        <h2 class="text-xl font-bold text-primary-800 mb-1">预订此果园</h2>
+        <p class="text-sm text-gray-500 mb-6">填写后跳转 WhatsApp，支付 RM5 订位。</p>
+        <form id="orderForm" class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">您的姓名 *</label>
+            <input type="text" id="name" required placeholder="例如：张三" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 outline-none" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">联系电话 *</label>
+            <input type="tel" id="phone" required placeholder="例如：012-3456789" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 outline-none" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">想预订的产品</label>
+            <select id="product" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 outline-none">
+              <option value="甜橙">甜橙</option>
+              <option value="青柠">青柠</option>
+              <option value="混合柑橘礼盒">混合柑橘礼盒</option>
+              <option value="其他 / 咨询">其他 / 咨询</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">数量 / 备注</label>
+            <textarea id="note" rows="2" placeholder="例如：10kg 甜橙" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary-400 outline-none resize-none"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3.5 rounded-xl shadow transition flex items-center justify-center gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            支付 RM5 订位 · 打开 WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary-900 text-primary-100 mt-16">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm">
+      <p>WhatsApp：<a href="https://wa.me/60167229681" class="underline">016-722 9681</a> · © 2026 果园汇</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const product = document.getElementById('product').value;
+      const note = document.getElementById('note').value.trim();
+      const text = `你好，我想预订【柔佛阳光柑橘园】\n产品：${product}\n数量/备注：${note || '无'}\n姓名：${name}\n电话：${phone}\n\n请协助安排 RM5 订位，谢谢！`;
+      window.open('https://wa.me/60167229681?text=' + encodeURIComponent(text), '_blank');
+    });
+  </script>
+</body>
+</html>
